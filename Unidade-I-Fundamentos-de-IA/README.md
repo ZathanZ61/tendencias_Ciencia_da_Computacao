@@ -11,7 +11,7 @@ Esta unidade reúne atividades introdutórias sobre Inteligência Artificial, id
 ## Material complementar
 
 - [PDF — Fundamentos de IA e Engenharia de Prompt](docs/Unidade_I_Fundamentos_de_IA_e_Engenharia_de_Prompt.pdf) — material de apoio utilizado como fonte no NotebookLM.
-- [Videoaula — Fundamentos de IA e Prompt](https://www.mediafire.com/file/qsz8azrv2bnkily/Fundamentos_de_IA_e_Prompt.mp4/file) — vídeo produzido com apoio do NotebookLM a partir do PDF.
+- [Videoaula — Como dominar as respostas da Inteligência Artificial](docs/videoaula-unidade-i-como-dominar-as-respostas-da-ia.mp4) — arquivo MP4 produzido com apoio do NotebookLM a partir do PDF.
 - [Documentação da produção da videoaula](docs/producao-da-videoaula.md) — registra o processo e a transparência sobre o uso de IA.
 
 Todos os trabalhos desta unidade estão reunidos nesta pasta. Os arquivos históricos duplicados foram consolidados sem eliminar o conteúdo exclusivo.
