@@ -17,7 +17,7 @@ As ferramentas de IA atuaram como apoio: pesquisar o conteúdo, articulá-lo com
 | ChatGPT | Pesquisa do conteúdo e junção desse conteúdo com as atividades realizadas e com o plano de ensino da disciplina |
 | Gemini | Apoio às atividades de engenharia de prompt da Unidade I |
 | Claude | Apoio à revisão de texto e à organização das ideias |
-| OpenHands (agente de IA) | Revisão: conferência do conteúdo contra as atividades e o plano de ensino, correção de links, padronização dos READMEs e geração dos PDFs das Unidades II, III e IV |
+| OpenHands (agente de IA) | Apoio pontual e de menor participação na revisão, organização dos arquivos e geração dos PDFs das Unidades II, III e IV, especialmente quando outras ferramentas atingiram limites de uso |
 
 ## O que foi verificado manualmente
 
