@@ -3,7 +3,7 @@
 ## Materiais publicados
 
 - [PDF — Fundamentos de IA e Engenharia de Prompt](Unidade_I_Fundamentos_de_IA_e_Engenharia_de_Prompt.pdf) — material de apoio utilizado como fonte no NotebookLM.
-- [Videoaula — Fundamentos de IA e Prompt](https://www.mediafire.com/file/qsz8azrv2bnkily/Fundamentos_de_IA_e_Prompt.mp4/file) — vídeo complementar produzido com apoio do NotebookLM.
+- [Videoaula — Como dominar as respostas da Inteligência Artificial](videoaula-unidade-i-como-dominar-as-respostas-da-ia.mp4) — arquivo MP4 armazenado nesta pasta e produzido com apoio do NotebookLM.
 
 ## Conteúdos abordados
 

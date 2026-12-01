@@ -12,7 +12,7 @@ As ferramentas de IA atuaram como apoio: pesquisar o conteúdo, articulá-lo com
 
 | Ferramenta | Uso |
 |---|---|
-| NotebookLM | Leitura do material da Unidade I e apoio à produção do PDF e da videoaula daquela unidade |
+| NotebookLM | Apoio à produção das videoaulas das Unidades I, II, III e IV a partir dos respectivos PDFs de apoio |
 | ChatGPT | Pesquisa do conteúdo e junção desse conteúdo com as atividades realizadas e com o plano de ensino da disciplina |
 | Claude | Apoio à revisão de texto e à organização das ideias |
 | OpenHands (agente de IA) | Revisão: conferência do conteúdo contra as atividades e o plano de ensino, correção de links, padronização dos READMEs e geração dos PDFs das Unidades II, III e IV |
@@ -23,6 +23,7 @@ As ferramentas de IA atuaram como apoio: pesquisar o conteúdo, articulá-lo com
 - Duas execuções reais na aplicação de triagem, com protocolos `CH-20261126-P725` e `CH-20261126-VCTH` confirmados por e-mail.
 - Conferência dos links internos e externos do repositório.
 - Leitura dos PDFs página a página após a geração.
+- Conferência da estrutura dos arquivos MP4 das Unidades II, III e IV; o conteúdo visual e a narração ainda precisam de revisão humana.
 
 ## Limites
 
