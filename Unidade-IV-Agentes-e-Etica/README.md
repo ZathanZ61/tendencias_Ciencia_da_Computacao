@@ -91,7 +91,7 @@ A documentação dos testes deve refletir somente execuções comprovadas. Em 27
 
 ## 9. Estado da implementação e das evidências
 
-A aplicação de referência está publicada em [sistema-de-triagem-automatica.vercel.app](https://sistema-de-triagem-automatica.vercel.app/). O repositório de Douglas permanece como fonte do código. A documentação complementar das duas execuções e da auditoria está registrada na [Pull Request #2](https://github.com/DouglasSM13/Sistema-de-Triagem-automatica---Vibe-Coder/pull/2), ainda sujeita à revisão do mantenedor.
+A aplicação de referência está publicada em [sistema-de-triagem-automatica.vercel.app](https://sistema-de-triagem-automatica.vercel.app/). O repositório de Douglas permanece como fonte do código. A documentação complementar das duas execuções e da auditoria está registrada na [Pull Request #2](https://github.com/DouglasSM13/Sistema-de-Triagem-automatica---Vibe-Coder/pull/2). O mantenedor já aprovou a versão atual, mas a PR permanece em rascunho e ainda não foi mesclada.
 
 **Resultados relatados em 27/11/2026:**
 - Abertura de chamado sobre saída de produtos no sistema de coleta: Software / Média, confirmação na página e sugestão inicial.
