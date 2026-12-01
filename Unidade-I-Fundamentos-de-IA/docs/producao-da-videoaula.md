@@ -21,4 +21,4 @@ O PDF de apoio foi elaborado com auxílio de ferramentas de Inteligência Artifi
 
 ## Transparência e responsabilidade acadêmica
 
-O uso de ferramentas de IA no preparo do PDF e da videoaula é declarado para manter a transparência do processo. O conteúdo deve ser conferido pelo estudante, com consulta às referências e avaliação crítica; as ferramentas de IA não substituem a revisão humana nem garantem ausência de erros.
+O uso de ferramentas de IA no preparo do PDF e da videoaula é declarado para manter a transparência do processo. Antes da entrega, o estudante conferiu o conteúdo e o avaliou criticamente. As ferramentas de IA não substituem a revisão humana nem garantem ausência de erros.
