@@ -4,6 +4,7 @@ Esta unidade reúne atividades sobre o uso de Inteligência Artificial como apoi
 
 ## Material complementar
 
+- [Videoaula — Programação Assistida por IA na Prática](docs/videoaula-unidade-ii-programacao-assistida-por-ia.mp4)
 - [PDF — Programação Assistida e Colaboração Humano-Máquina](docs/Unidade_II_Programacao_Assistida_e_Colaboracao_Humano_Maquina.pdf) — material de estudo com conceitos, estudos de caso, boas práticas, atividades e referências.
 
 ## Atividades

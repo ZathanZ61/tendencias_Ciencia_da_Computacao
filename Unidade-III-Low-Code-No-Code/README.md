@@ -103,6 +103,7 @@ O escopo desta etapa termina na organização e na classificação inicial das s
 - [04 — Testes e segurança](docs/04-testes-e-seguranca.md)
 - [05 — Análise crítica](docs/05-analise-critica.md)
 - [06 — Análise Low Code/No Code](docs/06-analise-low-code-no-code.md)
+- [Videoaula — O fim da programação tradicional](docs/videoaula-unidade-iii-fim-da-programacao-tradicional.mp4)
 - [PDF — Low Code, No Code e Vibecode](docs/Unidade_III_Low_Code_No_Code_e_Vibecode.pdf) — material de estudo com critérios de escolha de plataforma, arquitetura em camadas, riscos e referências.
 
 ---
